@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "versionCode": 27,
-  "changelog": "កំណែអាប់ដេតថ្មី v1.2.7:\n- កែសម្រួល Tab STS ថ្មីទាំងស្រុង៖ ដាក់វីដេអូជាបញ្ជីតាមភាគ (Episode), ប៊ូតុងកាត់ជាកង់ និងផ្គុំចូលគ្នា Auto\n- បន្ថែមប៊ូតុង [ប្រុស/ស្រី] និង [សម្រាយ] ផ្ញើវីដេអូ + Prompt.txt ផ្ទាល់ និងប៊ូតុង [បញ្ចូល] Paste Script Auto Generate ភ្លាមៗ\n- កែបញ្ហាសម្លេងនិយាយជាន់គ្នា ១០០% ដោយ Auto-Speed + ប្រព័ន្ធ AI ដកសម្លេងតួអង្គដើមទុកភ្លេងដើមលើទូរស័ព្ទផ្ទាល់\n- បន្ថែមប៊ូតុង [របៀបប្រើប្រាស់] មើលវីដេអូណែនាំបញ្ឈរផ្ទាល់ក្នុង App",
-  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.7/Trabekprey-App-Release.apk",
+  "version": "1.2.8",
+  "versionCode": 28,
+  "changelog": "កំណែអាប់ដេតថ្មី v1.2.8:\n- ផ្លាស់ប្តូរប្រព័ន្ធ License មកប្រើ Offline Device-Bound License ជាមួយ Admin Activate Key (Trabekprey App)\n- លុបចោលការភ្ជាប់ Login Google / Gmail OAuth ចាស់ទាំងស្រុង\n- បង្ហាញ Code ម៉ាស៊ីនទម្រង់ XXXX-XXXX-XXXX-XXXX (Code ១ ប្រើបានតែ ១ ទូរសព្ទ)\n- ផ្ទៀងផ្ទាត់ RSA-2048 ទាំង Code ម៉ាស៊ីន និង Gmail យ៉ាងតឹងរ៉ឹង (ដាច់ដោយឡែកពី Tools ផ្សេងៗ)",
+  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.8/Trabekprey-App-Release.apk",
   "directDownloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/latest/download/Trabekprey-App-Release.apk",
   "forceUpdate": true
 }
