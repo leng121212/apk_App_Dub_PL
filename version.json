@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "versionCode": 28,
-  "changelog": "កំណែអាប់ដេតថ្មី v1.2.8:\n- ផ្លាស់ប្តូរប្រព័ន្ធ License មកប្រើ Offline Device-Bound License ជាមួយ Admin Activate Key (Trabekprey App)\n- លុបចោលការភ្ជាប់ Login Google / Gmail OAuth ចាស់ទាំងស្រុង\n- បង្ហាញ Code ម៉ាស៊ីនទម្រង់ XXXX-XXXX-XXXX-XXXX (Code ១ ប្រើបានតែ ១ ទូរសព្ទ)\n- ផ្ទៀងផ្ទាត់ RSA-2048 ទាំង Code ម៉ាស៊ីន និង Gmail យ៉ាងតឹងរ៉ឹង (ដាច់ដោយឡែកពី Tools ផ្សេងៗ)",
-  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.8/Trabekprey-App-Release.apk",
+  "version": "1.2.9",
+  "versionCode": 29,
+  "changelog": "កំណែអាប់ដេតថ្មី v1.2.9:\n- បន្ថែម Model ថ្មី Trabekprey 01 (Free) & Trabekprey 02/03/04 ជាមួយប្រព័ន្ធគិតលុយ ABA KHQR Auto Payment (Save QR & Open ABA App)\n- បន្ថែមជម្រើស Gemini API Key (5-10 Key) ដោយ Auto ប្ដូរ Key ពេលអស់ Limit\n- បន្ថែមរបារ របៀបប្រើប្រាស់ (វិធីទី១ - វិធីទី៤) លើ Home, Dubbed និង STS\n- ជួសជុល Tab STS ឱ្យលេងវីដេអូរលូន ១០០% និងកែសំឡេងខ្មែរឱ្យត្រូវមាត់អក្សរ 0.00s មិនកាត់ពាក្យ\n- ពង្រឹងប្រព័ន្ធសុវត្ថិភាព Server Proxy & Live User Monitoring",
+  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.9/Trabekprey-App-Release.apk",
   "directDownloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/latest/download/Trabekprey-App-Release.apk",
   "forceUpdate": true
 }
