@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "versionCode": 29,
-  "changelog": "កំណែអាប់ដេតថ្មី v1.2.9:\n- បន្ថែម Model ថ្មី Trabekprey 01 (Free) & Trabekprey 02/03/04 ជាមួយប្រព័ន្ធគិតលុយ ABA KHQR Auto Payment (Save QR & Open ABA App)\n- បន្ថែមជម្រើស Gemini API Key (5-10 Key) ដោយ Auto ប្ដូរ Key ពេលអស់ Limit\n- បន្ថែមរបារ របៀបប្រើប្រាស់ (វិធីទី១ - វិធីទី៤) លើ Home, Dubbed និង STS\n- ជួសជុល Tab STS ឱ្យលេងវីដេអូរលូន ១០០% និងកែសំឡេងខ្មែរឱ្យត្រូវមាត់អក្សរ 0.00s មិនកាត់ពាក្យ\n- ពង្រឹងប្រព័ន្ធសុវត្ថិភាព Server Proxy & Live User Monitoring",
-  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.9/Trabekprey-App-Release.apk",
+  "version": "1.2.10",
+  "versionCode": 30,
+  "changelog": "កំណែអាប់ដេតថ្មី v1.2.10:\n- ជួសជុលបញ្ហា Error 500 លើវីដេអូ/File (.ts/.mp4) ដែលគ្មានសំឡេង ឬគ្មានសន្ទនា (រក្សាវីដេអូដើមស្វ័យប្រវត្តិ)\n- កែប៊ូតុង Setting និង Clear កុំឱ្យគាំងពេលមាន Error",
+  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.10/Trabekprey-App-Release.apk",
   "directDownloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/latest/download/Trabekprey-App-Release.apk",
   "forceUpdate": true
 }
