@@ -1,8 +1,9 @@
 {
-  "version": "1.2.11",
-  "versionCode": 31,
-  "changelog": "កំណែអាប់ដេតថ្មី v1.2.11:\n- ចាប់យក User មិនទាន់ Activate ក្នុង Admin Dashboard និងអាចចុច Activate / Ban ពីចម្ងាយ ១ ចុច\n- បន្ថែមប៊ូតុង Re-Gen លើវីដេអូដែលបកប្រែបរាជ័យ\n- គាំទ្រវិធីប្រើប្រាស់ (Tutorial Videos) ច្រើនឥតកំណត់ Auto Push ពី Admin Dashboard",
-  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.11/Trabekprey-App-Release.apk",
+  "version": "1.2.12",
+  "versionCode": 32,
+  "changelog": "កំណែអាប់ដេតថ្មី v1.2.12:\n- ដំណើរការ Offline 100% លើទូរសព្ទដោយស្វ័យប្រវត្តិ (TrabekASR 75 ភាសា + Trabekprey 01 + សំឡេង Piseth/Sreymom មិនបាច់ពឹង Server PC)\n- ម៉ូដែលភាសាចិនដំឡើងស្រាប់ក្នុង App និងគាំទ្រទាញយក 74 ភាសាផ្សេងទៀតដោយស្វ័យប្រវត្តិតាម Pop-up\n- ពង្រឹងប្រព័ន្ធសុវត្ថិភាព App (Anti-Tamper, R8 Obfuscation និងផ្ទៀងផ្ទាត់ SHA-256)",
+  "downloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/download/v1.2.12/Trabekprey-App-Release.apk",
   "directDownloadUrl": "https://github.com/leng121212/apk_App_Dub_PL/releases/latest/download/Trabekprey-App-Release.apk",
+  "sha256": "a825f04cbf4c26ff631e5114fca72bc1db160ce8cb1f4c1159253f3aca7e6407",
   "forceUpdate": true
 }
